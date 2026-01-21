@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|c:\\users\\akchughtai\\fyp_project\\assets\\!abdullah\\scripts\\firebaseauthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\firebaseauthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\ui_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\ui_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\profileimagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\profileimagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\coursevideoplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\coursevideoplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\sosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\sosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\locationservicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\locationservicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\assets\\!abdullah\\scripts\\phonedialer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28EB88D3-108D-BDFF-F05F-72CA2BB0D80A}|Assembly-CSharp.csproj|solutionrelative:assets\\!abdullah\\scripts\\phonedialer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2095B1-C06D-2E78-4551-FC883C94A0DB}|Assembly-CSharp-firstpass.csproj|C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\Plugins\\Android\\AndroidManifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CA2095B1-C06D-2E78-4551-FC883C94A0DB}|Assembly-CSharp-firstpass.csproj|solutionrelative:Assets\\Plugins\\Android\\AndroidManifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuizManager.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\QuizManager.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\QuizManager.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\QuizManager.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\QuizManager.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwDgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:45:49.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseVideoPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\CourseVideoPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\CourseVideoPlayer.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\CourseVideoPlayer.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\CourseVideoPlayer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:45:38.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-13T21:02:56.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SOSManager.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\SOSManager.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\SOSManager.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\SOSManager.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\SOSManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T20:53:23.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LocationServiceHandler.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\LocationServiceHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\LocationServiceHandler.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\LocationServiceHandler.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\LocationServiceHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T20:48:11.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileImageHandler.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\ProfileImageHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\ProfileImageHandler.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\ProfileImageHandler.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\ProfileImageHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwBgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:57:28.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhoneDialer.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\PhoneDialer.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\PhoneDialer.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\PhoneDialer.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\PhoneDialer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T20:52:39.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FirebaseAuthManager.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\FirebaseAuthManager.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\FirebaseAuthManager.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\FirebaseAuthManager.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\FirebaseAuthManager.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwHQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T21:14:25.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UI_Manager.cs",
+              "DocumentMoniker": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\UI_Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\!Abdullah\\Scripts\\UI_Manager.cs",
+              "ToolTip": "C:\\Users\\AKCHUGHTAI\\FYP_Project\\Assets\\!Abdullah\\Scripts\\UI_Manager.cs",
+              "RelativeToolTip": "Assets\\!Abdullah\\Scripts\\UI_Manager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T20:28:03.664Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

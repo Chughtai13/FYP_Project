@@ -1,0 +1,30 @@
+{
+  "project_info": {
+      "firebase_url":"null",
+    "project_number": "623063193360",
+    "project_id": "fypproject-805a3",
+    "storage_bucket": "fypproject-805a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623063193360:android:1254ad9a31fa832e1c7795",
+        "android_client_info": {
+          "package_name": "com.fyp.testing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMFlYbB8542lURG0nmH9Uph6UzIPM3h8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

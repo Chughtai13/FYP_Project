@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "questionText": "What should you do if you see smoke?",
+      "options": ["Ignore it", "Tell an adult", "Run around", "Go back to sleep"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What should you do if your clothes catch fire?",
+      "options": ["Run fast", "Jump in water", "Stop, Drop, and Roll", "Call a friend"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which number should you call in a fire emergency in Pakistan?",
+      "options": ["911", "100", "1122", "999"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Why should we never hide during a fire?",
+      "options": ["Because the fire might find you", "It’s too dark", "Rescuers can’t see you", "It’s boring"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "What should you do if the door is hot during a fire?",
+      "options": ["Open it but slowly", "Push it harder", "Don’t open it", "Knock loudly"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which of these is safe during a fire?",
+      "options": ["Hiding under the bed", "Playing with matches", "Crawling under smoke", "Calling your friend"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "What is the first move in Stop, Drop, and Roll?",
+      "options": ["Roll", "Stop", "Drop", "Scream"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What should you tell the operator when you call 1122?",
+      "options": ["Your favorite food", "Your name, address, and what’s happening", "What time it is", "How scared you are"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What should you do if you smell gas at home?",
+      "options": ["Turn on a fan", "Touch a light switch", "Ignore it", "Don’t touch switches and tell an adult"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Why should we practice Stop, Drop, and Roll?",
+      "options": ["For fun", "To know what to do during a fire", "To scare friends", "Because Captain Ali said so"],
+      "correctAnswerIndex": 1
+    }
+  ]
+}
